@@ -1,5 +1,11 @@
 # Sky Ring Rush ✈️
 
+[![make.fun](https://make.fun/badge/best-flight-game-20261220-1200.svg)](https://make.fun/bounty/best-flight-game-20261220-1200)
+[![make.fun rank](https://make.fun/badge/best-flight-game-20261220-1200/lan6523003/sky-ring-rush/rank.svg)](https://make.fun/bounty/best-flight-game-20261220-1200)
+[![make.fun reward](https://make.fun/badge/best-flight-game-20261220-1200/lan6523003/sky-ring-rush/reward.svg)](https://make.fun/bounty/best-flight-game-20261220-1200)
+
+🏆 **Bounty:** [Make the best flight game on make.fun](https://make.fun/bounty/best-flight-game-20261220-1200)
+
 A chase-cam 3D flight game in the browser. Thread **12 glowing rings** over a sunset alpine valley before the 90-second clock runs out. Chain clean passes to build your combo multiplier — miss a ring and the streak breaks. Dead-center passes earn a PERFECT bonus.
 
 ![Menu](screenshots/menu.png)
